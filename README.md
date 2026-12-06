@@ -72,14 +72,13 @@ rosetta-neurons/
 If you found this repository useful please consider starring ⭐ and citing:
 
 ```bibtex
-@misc{dravid2026neuronpopulationsexhibitdivergent,
-      title={Neuron Populations Exhibit Divergent Selectivity with Scale}, 
-      author={Amil Dravid and Yasaman Bahri and Alexei A. Efros and Yossi Gandelsman},
-      year={2026},
-      eprint={2606.03990},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2606.03990}, 
+@inproceedings{
+dravid2026neuron,
+title={Neuron Populations Exhibit Divergent Selectivity with Scale},
+author={Amil Dravid and Yasaman Bahri and Alexei A Efros and Yossi Gandelsman},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=DSJ3gXMTGb}
 }
 ```
 
